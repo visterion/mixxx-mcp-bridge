@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mixxx-mcp-bridge"
+version = "2.0.0"
+description = "MCP server that lets Claude (or any MCP client) DJ in Mixxx 2.5 on Linux"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12"
+# Exact pins live in requirements.txt (the venv is built from that file).
+dependencies = [
+    "mcp==1.30.0",
+    "python-rtmidi==1.5.8",
+]
+
+# The MCP server entry point is main.py in the repo root (run as `.venv/bin/python main.py`);
+# it is not part of the wheel (only `src` is), so there is no console script for it.
+[project.scripts]
+mixxx-mcp-bridge = "src.bridge:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

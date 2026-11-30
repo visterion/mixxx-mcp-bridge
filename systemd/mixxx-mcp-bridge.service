@@ -1,0 +1,37 @@
+# mixxx-mcp MIDI bridge - systemd user unit.
+#
+# Install (assumes the repo is cloned to ~/mixxx-mcp-bridge with its .venv; if you
+# cloned it elsewhere, change WorkingDirectory and ExecStart below):
+#   mkdir -p ~/.config/systemd/user
+#   cp systemd/mixxx-mcp-bridge.service ~/.config/systemd/user/   # or ln -s
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now mixxx-mcp-bridge
+#
+# Environment: the bridge only talks MIDI (ALSA sequencer) and the Unix socket
+# ($MIXXX_MCP_BRIDGE_SOCKET, default $XDG_RUNTIME_DIR/mixxx-mcp-bridge.sock). It never
+# reads the music folder, so it does not need MIXXX_MCP_MUSIC_ROOT; that variable is read
+# by the MCP server (main.py), which you register with your MCP client. To pass other
+# settings to the bridge, add Environment= lines in the [Service] section.
+#
+# Start order matters: bridge -> Mixxx -> MCP client. Mixxx 2.5.6 enumerates MIDI
+# controllers only at start-up (no MIDI hot-plug), so Mixxx must be (re)started AFTER
+# this unit is up, and again after every bridge restart (the old ALSA addresses are
+# gone). Whoever launches Mixxx must start it after the bridge.
+
+[Unit]
+Description=mixxx-mcp MIDI bridge (virtual mixxx-mcp ports + Mixxx state cache)
+Documentation=https://github.com/visterion/mixxx-mcp-bridge
+
+[Service]
+Type=simple
+WorkingDirectory=%h/mixxx-mcp-bridge
+Environment=PYTHONUNBUFFERED=1
+ExecStart=%h/mixxx-mcp-bridge/.venv/bin/python -m src.bridge
+Restart=on-failure
+RestartSec=2
+# Exit 3 = another bridge (or an old mixxx-mcp server) already owns the port
+# name or the socket; restarting would not help.
+RestartPreventExitStatus=3
+
+[Install]
+WantedBy=default.target
