@@ -109,6 +109,7 @@ _DECK_LAYOUT = [
     (16, "LoadSelectedTrack", "trigger", None, None),
     (17, "eject", "trigger", None, None),
     (18, "beatjump", "sbeats", None, None),  # signed jump; leaves beatjump_size alone
+    (36, "beats_translate_curpos", "trigger", None, None),  # set beatgrid beat at current position
     (20, "volume", "u14", 0.0, 1.0),
     (22, "pregain", "u14", 0.0, PREGAIN_MAX),
     (24, "bpm", "u14", 0.0, 327.64),  # 0.02 BPM steps

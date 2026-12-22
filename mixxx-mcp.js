@@ -81,6 +81,7 @@ var MixxxMCP = {}; // eslint-disable-line no-var
         [16, "LoadSelectedTrack", "trigger"],
         [17, "eject", "trigger"],
         [18, "beatjump", "sbeats"],
+        [36, "beats_translate_curpos", "trigger"],
         [20, "volume", "u14", 0.0, 1.0],
         [22, "pregain", "u14", 0.0, PREGAIN_MAX],
         [24, "bpm", "u14", 0.0, 327.64],
