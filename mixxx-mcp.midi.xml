@@ -44,6 +44,7 @@
             <control><group>[Channel1]</group><key>MixxxMCP.incomingCC</key><description>[Channel1] LoadSelectedTrack (trigger)</description><status>0xB0</status><midino>0x10</midino><options><script-binding/></options></control>
             <control><group>[Channel1]</group><key>MixxxMCP.incomingCC</key><description>[Channel1] eject (trigger)</description><status>0xB0</status><midino>0x11</midino><options><script-binding/></options></control>
             <control><group>[Channel1]</group><key>MixxxMCP.incomingCC</key><description>[Channel1] beatjump (sbeats)</description><status>0xB0</status><midino>0x12</midino><options><script-binding/></options></control>
+            <control><group>[Channel1]</group><key>MixxxMCP.incomingCC</key><description>[Channel1] beats_translate_curpos (trigger)</description><status>0xB0</status><midino>0x24</midino><options><script-binding/></options></control>
             <control><group>[Channel1]</group><key>MixxxMCP.incomingCC</key><description>[Channel1] volume (u14_msb)</description><status>0xB0</status><midino>0x14</midino><options><script-binding/></options></control>
             <control><group>[Channel1]</group><key>MixxxMCP.incomingCC</key><description>[Channel1] volume (u14_lsb)</description><status>0xB0</status><midino>0x15</midino><options><script-binding/></options></control>
             <control><group>[Channel1]</group><key>MixxxMCP.incomingCC</key><description>[Channel1] pregain (u14_msb)</description><status>0xB0</status><midino>0x16</midino><options><script-binding/></options></control>
@@ -77,6 +78,7 @@
             <control><group>[Channel2]</group><key>MixxxMCP.incomingCC</key><description>[Channel2] LoadSelectedTrack (trigger)</description><status>0xB1</status><midino>0x10</midino><options><script-binding/></options></control>
             <control><group>[Channel2]</group><key>MixxxMCP.incomingCC</key><description>[Channel2] eject (trigger)</description><status>0xB1</status><midino>0x11</midino><options><script-binding/></options></control>
             <control><group>[Channel2]</group><key>MixxxMCP.incomingCC</key><description>[Channel2] beatjump (sbeats)</description><status>0xB1</status><midino>0x12</midino><options><script-binding/></options></control>
+            <control><group>[Channel2]</group><key>MixxxMCP.incomingCC</key><description>[Channel2] beats_translate_curpos (trigger)</description><status>0xB1</status><midino>0x24</midino><options><script-binding/></options></control>
             <control><group>[Channel2]</group><key>MixxxMCP.incomingCC</key><description>[Channel2] volume (u14_msb)</description><status>0xB1</status><midino>0x14</midino><options><script-binding/></options></control>
             <control><group>[Channel2]</group><key>MixxxMCP.incomingCC</key><description>[Channel2] volume (u14_lsb)</description><status>0xB1</status><midino>0x15</midino><options><script-binding/></options></control>
             <control><group>[Channel2]</group><key>MixxxMCP.incomingCC</key><description>[Channel2] pregain (u14_msb)</description><status>0xB1</status><midino>0x16</midino><options><script-binding/></options></control>
@@ -110,6 +112,7 @@
             <control><group>[Channel3]</group><key>MixxxMCP.incomingCC</key><description>[Channel3] LoadSelectedTrack (trigger)</description><status>0xB2</status><midino>0x10</midino><options><script-binding/></options></control>
             <control><group>[Channel3]</group><key>MixxxMCP.incomingCC</key><description>[Channel3] eject (trigger)</description><status>0xB2</status><midino>0x11</midino><options><script-binding/></options></control>
             <control><group>[Channel3]</group><key>MixxxMCP.incomingCC</key><description>[Channel3] beatjump (sbeats)</description><status>0xB2</status><midino>0x12</midino><options><script-binding/></options></control>
+            <control><group>[Channel3]</group><key>MixxxMCP.incomingCC</key><description>[Channel3] beats_translate_curpos (trigger)</description><status>0xB2</status><midino>0x24</midino><options><script-binding/></options></control>
             <control><group>[Channel3]</group><key>MixxxMCP.incomingCC</key><description>[Channel3] volume (u14_msb)</description><status>0xB2</status><midino>0x14</midino><options><script-binding/></options></control>
             <control><group>[Channel3]</group><key>MixxxMCP.incomingCC</key><description>[Channel3] volume (u14_lsb)</description><status>0xB2</status><midino>0x15</midino><options><script-binding/></options></control>
             <control><group>[Channel3]</group><key>MixxxMCP.incomingCC</key><description>[Channel3] pregain (u14_msb)</description><status>0xB2</status><midino>0x16</midino><options><script-binding/></options></control>
@@ -143,6 +146,7 @@
             <control><group>[Channel4]</group><key>MixxxMCP.incomingCC</key><description>[Channel4] LoadSelectedTrack (trigger)</description><status>0xB3</status><midino>0x10</midino><options><script-binding/></options></control>
             <control><group>[Channel4]</group><key>MixxxMCP.incomingCC</key><description>[Channel4] eject (trigger)</description><status>0xB3</status><midino>0x11</midino><options><script-binding/></options></control>
             <control><group>[Channel4]</group><key>MixxxMCP.incomingCC</key><description>[Channel4] beatjump (sbeats)</description><status>0xB3</status><midino>0x12</midino><options><script-binding/></options></control>
+            <control><group>[Channel4]</group><key>MixxxMCP.incomingCC</key><description>[Channel4] beats_translate_curpos (trigger)</description><status>0xB3</status><midino>0x24</midino><options><script-binding/></options></control>
             <control><group>[Channel4]</group><key>MixxxMCP.incomingCC</key><description>[Channel4] volume (u14_msb)</description><status>0xB3</status><midino>0x14</midino><options><script-binding/></options></control>
             <control><group>[Channel4]</group><key>MixxxMCP.incomingCC</key><description>[Channel4] volume (u14_lsb)</description><status>0xB3</status><midino>0x15</midino><options><script-binding/></options></control>
             <control><group>[Channel4]</group><key>MixxxMCP.incomingCC</key><description>[Channel4] pregain (u14_msb)</description><status>0xB3</status><midino>0x16</midino><options><script-binding/></options></control>
